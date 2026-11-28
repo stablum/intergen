@@ -6,6 +6,7 @@ mod config;
 mod control_page;
 mod effect_tuner;
 mod effects;
+mod external_output;
 mod generation;
 mod help_text;
 mod parameters;

@@ -7,7 +7,7 @@ pub(crate) struct HelpEntry {
     pub(crate) explanation: &'static str,
 }
 
-const TOP_LEVEL_HELP: [HelpEntry; 6] = [
+const TOP_LEVEL_HELP: [HelpEntry; 7] = [
     HelpEntry {
         startup: "F1 cycles help views",
         overlay: "F1: Cycle help views",
@@ -43,6 +43,12 @@ const TOP_LEVEL_HELP: [HelpEntry; 6] = [
         overlay: "F5: Toggle the recent interactive changes page",
         binding: "F5",
         explanation: "Toggle the recent interactive changes page.",
+    },
+    HelpEntry {
+        startup: "F6 toggles clean fullscreen output on a secondary display",
+        overlay: "F6: Toggle external display output",
+        binding: "F6",
+        explanation: "Toggle the fullscreen scene on a secondary display with all overlays hidden.",
     },
 ];
 

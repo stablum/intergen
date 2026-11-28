@@ -1,5 +1,5 @@
 use bevy::prelude::*;
-use bevy::window::PresentMode;
+use bevy::window::{ExitCondition, PresentMode};
 
 use crate::blender_export::{
     AutomatedBlendExport, automated_blend_export_system, blender_export_input_system,
@@ -19,6 +19,7 @@ use crate::effect_tuner::{
     capture_config_toml_reset_baseline_system, effect_tuner_input_system,
 };
 use crate::effects::EffectsPlugin;
+use crate::external_output::external_output_system;
 use crate::generation::{NeutralParameterInputState, generation_input_system};
 use crate::presets::{
     AutomatedScenePresetLoad, PresetBrowserState, automated_scene_preset_load_system,
@@ -78,6 +79,7 @@ pub fn run() {
                 present_mode: PresentMode::from(app_config.window.present_mode),
                 ..default()
             }),
+            exit_condition: ExitCondition::OnPrimaryClosed,
             ..default()
         }))
         .add_plugins(EffectsPlugin)
@@ -105,6 +107,7 @@ pub fn run() {
                 generation_input_system,
                 sync_spawn_debug_overlay_system,
                 apply_effect_tuner_system,
+                external_output_system,
                 update_effect_tuner_overlay_system,
                 update_effect_tuner_group_overlay_system,
                 update_effect_tuner_list_overlay_system,

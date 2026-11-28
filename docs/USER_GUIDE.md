@@ -111,6 +111,15 @@ To load a preset on startup:
 cargo run -- --load-scene-preset scene-presets\example.toml
 ```
 
+## External display output
+
+In Windows, press `Win + P` and choose **Extend**. Keep the Intergen controls
+on the primary display and press `F6` to present the live scene fullscreen on
+the secondary display. All scene edits, camera moves, and effects appear live.
+Help, menus, notifications, and the spawn debug wireframe stay in the control
+window. Press `F6` again to close the output. If several secondary displays
+are connected, Intergen uses the leftmost one.
+
 ## Screenshots
 
 Press `F12` during an interactive run to write a timestamped image under

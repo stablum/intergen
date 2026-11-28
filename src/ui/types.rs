@@ -48,7 +48,7 @@ const KEYBOARD_FUNCTION_ROW: [KeyboardHelpKeySpec; 13] = [
         "Export the current scene as a Blender .blend.",
     ),
     keyboard_help_key("F5", 1.0, true, "Toggle recent interactive changes."),
-    keyboard_help_key("F6", 1.0, false, KEYBOARD_HELP_UNUSED_TEXT),
+    keyboard_help_key("F6", 1.0, true, "Toggle external display output."),
     keyboard_help_key("F7", 1.0, false, KEYBOARD_HELP_UNUSED_TEXT),
     keyboard_help_key("F8", 1.0, false, KEYBOARD_HELP_UNUSED_TEXT),
     keyboard_help_key("F9", 1.0, false, KEYBOARD_HELP_UNUSED_TEXT),

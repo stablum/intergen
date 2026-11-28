@@ -14,12 +14,13 @@ geometry behind the generation controls, see the
 | `F3` | Scene presets | open ↔ closed | Load, save, free, and resolve collisions for slots `00`–`99`. |
 | `F4` | Blender export | Each press starts an export. | No page; writes a timestamped `.blend` under `blend-exports/`. |
 | `F5` | Recent changes | open ↔ closed | Read-only; neutral controls remain available while it is open. |
+| `F6` | External display output | on ↔ off | Show the live scene fullscreen on a secondary display with all overlays hidden. |
 | `F12` | Screenshot | Each press captures an image. | No page; writes a screenshot under `screenshots/`. |
 
 Only one of the `F2`, `F3`, and `F5` pages can be open at a time. Opening one
 closes the other active page and hides `F1` help. Press `Esc` to close the
-current page or help overlay. `F4` and `F12` perform immediate actions rather
-than opening modes.
+current page or help overlay. `F4`, `F6`, and `F12` are available from the main
+window. `F6` also works while any page is open.
 
 ## F1: help
 
@@ -108,6 +109,13 @@ values are excluded, so the list does not flood.
 
 F5 is read-only and does not capture neutral bindings: camera, generation, and
 other regular controls continue to work while it is open.
+
+## F6: external display output
+
+Press `F6` to open the clean fullscreen output and press it again to close it.
+Connect your display or projector and use Windows **Extend** mode. The live
+scene and post effects appear on the secondary display, while Intergen's text,
+menus, notifications, and debug wireframe stay in the main window.
 
 ## F12: screenshots
 
