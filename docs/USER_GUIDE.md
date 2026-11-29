@@ -117,8 +117,9 @@ In Windows, press `Win + P` and choose **Extend**. Keep the Intergen controls
 on the primary display and press `F6` to present the live scene fullscreen on
 the secondary display. All scene edits, camera moves, and effects appear live.
 Help, menus, notifications, and the spawn debug wireframe stay in the control
-window. Press `F6` again to close the output. If several secondary displays
-are connected, Intergen uses the leftmost one.
+window. The output fits the controller's scene to the display, adding black
+bars when the aspect ratios differ. Press `F6` again to close the output.
+If several secondary displays are connected, Intergen uses the leftmost one.
 
 ## Screenshots
 

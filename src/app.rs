@@ -19,7 +19,7 @@ use crate::effect_tuner::{
     capture_config_toml_reset_baseline_system, effect_tuner_input_system,
 };
 use crate::effects::EffectsPlugin;
-use crate::external_output::external_output_system;
+use crate::external_output::{ExternalOutputPlugin, external_output_system};
 use crate::generation::{NeutralParameterInputState, generation_input_system};
 use crate::presets::{
     AutomatedScenePresetLoad, PresetBrowserState, automated_scene_preset_load_system,
@@ -83,6 +83,7 @@ pub fn run() {
             ..default()
         }))
         .add_plugins(EffectsPlugin)
+        .add_plugins(ExternalOutputPlugin)
         .add_plugins(SpawnDebugOverlayPlugin)
         .add_systems(
             Startup,

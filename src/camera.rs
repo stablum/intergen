@@ -1,5 +1,6 @@
 use bevy::ecs::query::QueryFilter;
 use bevy::prelude::*;
+use bevy::render::extract_component::ExtractComponent;
 
 use crate::config::{AppConfig, CameraConfig};
 use crate::control_page::{
@@ -28,7 +29,7 @@ impl CameraRig {
     }
 }
 
-#[derive(Component)]
+#[derive(Clone, Copy, Component, ExtractComponent)]
 pub(crate) struct SceneCamera;
 
 pub(crate) fn camera_input_system(
